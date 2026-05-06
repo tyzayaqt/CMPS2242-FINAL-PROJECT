@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Belize Holidays 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  
+  <style>
+    :root {
+      --pink:      #f472b6;
+      --pink-lt:   #af8ca0;
+      --pink-mid:  #fbcfe8;
+      --pink-deep: #db2777;
+      --gold:      #e8a020;
+      --gold-lt:   #fef3c7;
+      --white:     #ffffff;
+      --text:      #4a1030;
+      --muted:     #c084a0;
+      --muted2:    #9d4e72;
+      --border:    #f9a8d4;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--pink-lt);
+      min-height: 100vh;
+      padding: 32px 16px 64px;
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--white);
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+    }
+    .announce {
+      background: var(--pink);
+      padding: 8px 16px;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: #fff;
+    }
+    .header {
+      padding: 20px 32px 16px;
+      border-bottom: 1.5px solid var(--pink-mid);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--white);
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--pink-deep);
+      text-align: center;
+      line-height: 1.1;
+    }
+    .logo em { color: var(--gold); font-style: italic; }
+    .logo small {
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .nav { display: flex; gap: 20px; }
+    .nav a {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted2);
+      cursor: pointer;
+      text-decoration: none;
+      transition: color .2s;
+    }
+    .nav a:hover, .nav a.act { color: var(--pink-deep); }
+    .hero {
+      background: var(--pink-lt);
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+      border-bottom: 1.5px solid var(--pink-mid);
+    }
+    .hero-left .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .hero-left h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .hero-left h1 em { color: var(--pink-deep); font-style: italic; }
+    .today-bar {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .today-bar.holiday { border-color: var(--pink-deep); background: #fdf2f8; }
+    .today-bar .tb-icon { font-size: 22px; flex-shrink: 0; }
+    .today-bar .tb-label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+    .today-bar .tb-title { font-size: 14px; font-weight: 600; color: var(--text); }
+    .today-bar .tb-msg { font-size: 11px; color: var(--muted2); margin-top: 2px; }
+    .hero-right { display: flex; flex-direction: column; gap: 10px; }
+    .stat-pill {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .stat-pill .sp-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--pink-lt);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .stat-pill .sp-label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+    .stat-pill .sp-val { font-size: 15px; font-weight: 600; color: var(--text); }
+    .stat-pill .sp-sub { font-size: 11px; color: var(--muted); }
+    .body { padding: 24px 32px 32px; }
+    .section-nav {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .snav-btn {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 20px;
+      border: 1.5px solid var(--border);
+      background: transparent;
+      color: var(--muted2);
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .snav-btn:hover { border-color: var(--pink); color: var(--pink-deep); }
+    .snav-btn.act { background: var(--pink-deep); border-color: var(--pink-deep); color: #fff; }
+    .section-label {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-label::after { content: ''; flex: 1; height: 1px; background: var(--pink-mid); }
+    .h-grid { display: flex; flex-direction: column; gap: 8px; }
+    .h-card {
+      background: var(--white);
+      border: 1.5px solid var(--pink-mid);
+      border-radius: 12px;
+      padding: 13px 18px;
+      display: grid;
+      grid-template-columns: 52px 1fr auto;
+      align-items: center;
+      gap: 14px;
+      transition: all .15s;
+    }
+    .h-card:hover { border-color: var(--pink); background: var(--pink-lt); }
+    .h-card.next-up { border-color: var(--pink-deep); background: #fdf2f8; }
+    .h-card.past { opacity: .45; }
+    .h-card .num {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--pink-deep);
+      text-align: center;
+      line-height: 1;
+    }
+    .h-card .dname {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 2px;
+    }
+    .h-card .occ { font-size: 13px; font-weight: 600; color: var(--text); }
+    .h-card .dt { font-size: 11px; color: var(--muted); margin-top: 3px; }
+    .badge {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+    .badge.month { background: var(--pink-lt); color: var(--pink-deep); border: 1px solid var(--border); }
+    .badge.next  { background: var(--pink-deep); color: #fff; }
+    .empty { text-align: center; padding: 32px; font-size: 13px; color: var(--muted); font-weight: 600; }
+    @media (max-width: 600px) {
+      .hero { grid-template-columns: 1fr; }
+      .header { flex-direction: column; gap: 14px; }
+      .nav { justify-content: center; }
+      body { padding: 16px 8px 48px; }
+      .hero, .body { padding: 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="announce">✦ Belize Public &amp; Bank Holidays 2026 ✦</div>
+
+  <div class="header">
+    <div style="width:80px"></div>
+    <div class="logo"><em>Belize</em> Holidays<small>life &amp; public co.</small></div>
+    <nav class="nav">
+      <a class="act" href="#">Home</a>
+      <a href="#">This month</a>
+      <a href="#">Next month</a>
+      <a href="#">About</a>
+    </nav>
+  </div>
+
+  <div class="hero">
+    <div class="hero-left">
+      <div class="eyebrow">✦ the new you need</div>
+      <h1>let's check<br><em>your holidays</em></h1>
+      <div id="today-bar-wrap"></div>
+    </div>
+    <div class="hero-right">
+      <div class="stat-pill">
+        <div class="sp-icon">📅</div>
+        <div>
+          <div class="sp-label">Next holiday</div>
+          <div class="sp-val" id="next-occ">—</div>
+          <div class="sp-sub" id="next-dt"></div>
+        </div>
+      </div>
+      <div class="stat-pill">
+        <div class="sp-icon">⏳</div>
+        <div>
+          <div class="sp-label">Days away</div>
+          <div class="sp-val" id="next-days">—</div>
+          <div class="sp-sub">from today</div>
+        </div>
+      </div>
+      <div class="stat-pill">
+        <div class="sp-icon">🗓️</div>
+        <div>
+          <div class="sp-label">Total holidays</div>
+          <div class="sp-val">14</div>
+          <div class="sp-sub">in 2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="body">
+    <div class="section-nav">
+      <button class="snav-btn act" onclick="filterM('all', this)">All 2026</button>
+      <button class="snav-btn" onclick="filterM(1,  this)">January</button>
+      <button class="snav-btn" onclick="filterM(3,  this)">March</button>
+      <button class="snav-btn" onclick="filterM(4,  this)">April</button>
+      <button class="snav-btn" onclick="filterM(5,  this)">May</button>
+      <button class="snav-btn" onclick="filterM(8,  this)">August</button>
+      <button class="snav-btn" onclick="filterM(9,  this)">September</button>
+      <button class="snav-btn" onclick="filterM(10, this)">October</button>
+      <button class="snav-btn" onclick="filterM(11, this)">November</button>
+      <button class="snav-btn" onclick="filterM(12, this)">December</button>
+    </div>
+    <div class="section-label" id="sec-label">All holidays</div>
+    <div class="h-grid" id="h-grid"></div>
+  </div>
+</div>
+
+<script>
+  const holidays = [
+    { day: 'Thursday', date: '2026-01-01', occasion: "New Year's Day" },
+    { day: 'Thursday', date: '2026-01-15', occasion: 'George Price Day' },
+    { day: 'Monday',   date: '2026-03-09', occasion: 'National Heroes and Benefactor Day' },
+    { day: 'Friday',   date: '2026-04-03', occasion: 'Good Friday' },
+    { day: 'Saturday', date: '2026-04-04', occasion: 'Holy Saturday' },
+    { day: 'Monday',   date: '2026-04-06', occasion: 'Easter Monday' },
+    { day: 'Friday',   date: '2026-05-01', occasion: 'Labour Day' },
+    { day: 'Saturday', date: '2026-08-01', occasion: 'Emancipation Day' },
+    { day: 'Thursday', date: '2026-09-10', occasion: "St. George's Caye Day" },
+    { day: 'Monday',   date: '2026-09-21', occasion: 'Independence Day' },
+    { day: 'Monday',   date: '2026-10-12', occasion: "Indigenous People's Resistance Day" },
+    { day: 'Thursday', date: '2026-11-19', occasion: 'Garifuna Settlement Day' },
+    { day: 'Friday',   date: '2026-12-25', occasion: 'Christmas Day' },
+    { day: 'Saturday', date: '2026-12-26', occasion: 'Boxing Day' },
+  ];
+
+  const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const MFULL  = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+  const todayStr = new Date().toISOString().slice(0, 10);
+  const nextH    = holidays.find(h => h.date > todayStr);
+
+  function fmt(ds) {
+    const [, m, d] = ds.split('-');
+    return { d: parseInt(d), m: MONTHS[parseInt(m) - 1], mNum: parseInt(m) };
+  }
+
+  function initHero() {
+    const todayH    = holidays.find(h => h.date === todayStr);
+    const wrap      = document.getElementById('today-bar-wrap');
+    const dateLabel = new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+
+    if (todayH) {
+      wrap.innerHTML = `
+        <div class="today-bar holiday">
+          <div class="tb-icon">🎉</div>
+          <div>
+            <div class="tb-label">${dateLabel}</div>
+            <div class="tb-title">${todayH.occasion}</div>
+            <div class="tb-msg">Congratulations — you deserve a break today!</div>
+          </div>
+        </div>`;
+    } else {
+      wrap.innerHTML = `
+        <div class="today-bar">
+          <div class="tb-icon">📆</div>
+          <div>
+            <div class="tb-label">${dateLabel}</div>
+            <div class="tb-title">Not a holiday today</div>
+            <div class="tb-msg">Hold on a bit longer — you've got this.</div>
+          </div>
+        </div>`;
+    }
+
+    if (nextH) {
+      const { d, m } = fmt(nextH.date);
+      const diff = Math.round((new Date(nextH.date) - new Date(todayStr)) / 86400000);
+      document.getElementById('next-occ').textContent  = nextH.occasion;
+      document.getElementById('next-dt').textContent   = `${nextH.day}, ${m} ${d}`;
+      document.getElementById('next-days').textContent = diff;
+    }
+  }
+
+  function renderGrid(list) {
+    const g = document.getElementById('h-grid');
+    if (!list.length) {
+      g.innerHTML = '<div class="empty">No holidays this period.</div>';
+      return;
+    }
+    g.innerHTML = list.map(h => {
+      const { d, m } = fmt(h.date);
+      const isNext   = h === nextH;
+      const isPast   = h.date < todayStr;
+      const cls      = isNext ? 'next-up' : isPast ? 'past' : '';
+      const badge    = isNext
+        ? '<span class="badge next">Next</span>'
+        : `<span class="badge month">${m}</span>`;
+      return `
+        <div class="h-card ${cls}">
+          <div>
+            <div class="num">${d}</div>
+            <div class="dname">${h.day.slice(0, 3)}</div>
+          </div>
+          <div>
+            <div class="occ">${h.occasion}</div>
+            <div class="dt">${h.day}, ${m} ${d} 2026</div>
+          </div>
+          ${badge}
+        </div>`;
+    }).join('');
+  }
+
+  function filterM(m, btn) {
+    document.querySelectorAll('.snav-btn').forEach(b => b.classList.remove('act'));
+    btn.classList.add('act');
+    const list  = m === 'all' ? holidays : holidays.filter(h => fmt(h.date).mNum === m);
+    const label = m === 'all' ? 'All holidays' : `${MFULL[m - 1]} holidays`;
+    document.getElementById('sec-label').textContent = label;
+    renderGrid(list);
+  }
+
+  initHero();
+  renderGrid(holidays);
+</script>
+</body>
+</html>
